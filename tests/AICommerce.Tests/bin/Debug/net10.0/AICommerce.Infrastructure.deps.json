@@ -1,0 +1,55 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AICommerce.Infrastructure/1.0.0": {
+        "dependencies": {
+          "AICommerce.Application": "1.0.0"
+        },
+        "runtime": {
+          "AICommerce.Infrastructure.dll": {}
+        }
+      },
+      "AICommerce.Application/1.0.0": {
+        "dependencies": {
+          "AICommerce.Domain": "1.0.0"
+        },
+        "runtime": {
+          "AICommerce.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "AICommerce.Domain/1.0.0": {
+        "runtime": {
+          "AICommerce.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AICommerce.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AICommerce.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AICommerce.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

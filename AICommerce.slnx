@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AICommerce.API/AICommerce.API.csproj" />
+    <Project Path="src/AICommerce.Application/AICommerce.Application.csproj" />
+    <Project Path="src/AICommerce.Domain/AICommerce.Domain.csproj" />
+    <Project Path="src/AICommerce.Infrastructure/AICommerce.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AICommerce.Tests/AICommerce.Tests.csproj" />
+  </Folder>
+</Solution>
